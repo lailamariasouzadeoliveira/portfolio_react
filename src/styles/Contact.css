@@ -1,0 +1,114 @@
+/* Contact.css */
+
+.contato {
+  position: relative;
+  z-index: 1;
+  padding: var(--spacing-2xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+.contato-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.formulario {
+  background-color: var(--secondary);
+  padding: var(--spacing-xl);
+  border-radius: 0.5rem;
+  margin-bottom: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.campo input,
+.campo textarea {
+  padding: 0.75rem;
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 82, 204, 0.1);
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.formulario button {
+  margin-top: var(--spacing-sm);
+}
+
+.success-message {
+  padding: var(--spacing-md);
+  background-color: rgba(40, 167, 69, 0.1);
+  color: var(--success);
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-align: center;
+  margin-top: var(--spacing-md);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--secondary);
+  border-radius: 50%;
+  color: var(--foreground);
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: var(--primary);
+  color: white;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .contato {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .social-links {
+    gap: var(--spacing-md);
+  }
+
+  .social-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}

@@ -1,0 +1,68 @@
+/* ProjectCard.css */
+
+.card-projeto {
+  background-color: var(--secondary);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: var(--spacing-lg);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-projeto:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary);
+}
+
+.card-projeto .line-accent {
+  height: 4px;
+  width: 3rem;
+  background-color: var(--primary);
+  border-radius: 2px;
+  margin-bottom: var(--spacing-md);
+  transition: width 0.3s ease;
+}
+
+.card-projeto:hover .line-accent {
+  width: 100%;
+}
+
+.card-projeto h4 {
+  margin-bottom: var(--spacing-sm);
+}
+
+.card-projeto p {
+  flex-grow: 1;
+  margin-bottom: var(--spacing-md);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.project-tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background-color: rgba(0, 82, 204, 0.1);
+  color: var(--primary);
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 600;
+  transition: gap 0.3s ease;
+}
+
+.project-link:hover {
+  gap: 0.75rem;
+}

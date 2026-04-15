@@ -1,0 +1,24 @@
+/* ProjectsSection.css */
+
+.projetos {
+  position: relative;
+  z-index: 1;
+  padding: var(--spacing-2xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+.projetos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+  .projetos {
+    padding: var(--spacing-xl) 0;
+  }
+
+  .projetos-container {
+    grid-template-columns: 1fr;
+  }
+}

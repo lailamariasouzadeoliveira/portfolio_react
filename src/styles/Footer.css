@@ -1,0 +1,26 @@
+/* Footer.css */
+
+footer {
+  position: relative;
+  z-index: 1;
+  margin-top: var(--spacing-2xl);
+  padding: var(--spacing-xl) 0;
+  border-top: 1px solid var(--border);
+  background-color: var(--secondary);
+  text-align: center;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+.footer-tech {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  footer {
+    margin-top: var(--spacing-xl);
+    padding: var(--spacing-lg) 0;
+  }
+}
